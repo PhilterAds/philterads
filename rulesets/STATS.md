@@ -1,16 +1,16 @@
 # Ruleset build stats
 
-Built 2026-11-23T17:00:05.350Z
+Built 2026-11-30T17:58:11.898Z
 
 | list | source version | filters read | DNR rules written | $popup hosts (global/scoped) | skipped by DNR converter | dropped: main_frame policy | dropped: safety domains | dropped: regex overflow | cosmetic generic/specific/exceptions | cosmetic skipped (extended) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| easylist | Version: 202611231646 | 77674 | 3941 | 2719/20 | 5188 | 0 | 9 | 0 | 13636/8964/245 | 512 |
-| easyprivacy | Version: 202611231646 | 56821 | 9338 | 0/0 | 53 | 0 | 30 | 0 | 2/0/0 | 23 |
-| malware | Updated: 2026-11-23T12:10:14Z | 1935 | 1342 | 0/0 | 0 | 0 | 0 | 0 | 0/0/0 | 0 |
-| cookies | Last modified: 2026-11-23 11:00 UTC | 25417 | 1793 | 0/0 | 1432 | 0 | 0 | 0 | 15274/6290/239 | 71 |
-| annoyances | Version: 202611231100 | 54277 | 3205 | 0/0 | 3687 | 0 | 7 | 0 | 27308/15579/340 | 3210 |
+| easylist | Version: 202611301752 | 79029 | 3950 | 2505/20 | 4983 | 0 | 9 | 0 | 13635/8995/245 | 516 |
+| easyprivacy | Version: 202611301752 | 56908 | 9377 | 0/0 | 55 | 0 | 31 | 0 | 2/0/0 | 25 |
+| malware | Updated: 2026-11-30T12:08:29Z | 1952 | 1349 | 0/0 | 0 | 0 | 0 | 0 | 0/0/0 | 0 |
+| cookies | Last modified: 2026-11-30 11:00 UTC | 25432 | 1793 | 0/0 | 1434 | 0 | 0 | 0 | 15274/6301/239 | 71 |
+| annoyances | Version: 202611301100 | 54312 | 3207 | 0/0 | 3691 | 0 | 7 | 0 | 27309/15603/340 | 3212 |
 
-Enabled-by-default static rules (core + safety + easylist + easyprivacy + malware): **14679**. Chrome guarantees 30k per extension plus a shared pool; this build's policy cap is 150000.
+Enabled-by-default static rules (core + safety + easylist + easyprivacy + malware): **14734**. Chrome guarantees 30k per extension plus a shared pool; this build's policy cap is 150000.
 
 Notes:
 

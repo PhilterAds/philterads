@@ -3,34 +3,34 @@
   "ranges": [
    [
     1,
-    3425
+    3433
    ]
   ],
-  "total": 3941
+  "total": 3950
  },
  "easyprivacy": {
   "ranges": [
    [
     1,
-    8494
+    8529
    ]
   ],
-  "total": 9338
+  "total": 9377
  },
  "malware": {
   "ranges": [
    [
     1,
-    1342
+    1349
    ]
   ],
-  "total": 1342
+  "total": 1349
  },
  "cookies": {
   "ranges": [
    [
     1,
-    1369
+    1368
    ]
   ],
   "total": 1793
@@ -42,7 +42,7 @@
     2666
    ]
   ],
-  "total": 3205
+  "total": 3207
  },
  "core": {
   "ranges": [
