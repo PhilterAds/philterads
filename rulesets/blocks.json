@@ -3,46 +3,46 @@
   "ranges": [
    [
     1,
-    3445
+    3437
    ]
   ],
-  "total": 3962
+  "total": 3956
  },
  "easyprivacy": {
   "ranges": [
    [
     1,
-    8575
+    8578
    ]
   ],
-  "total": 9423
+  "total": 9427
  },
  "malware": {
   "ranges": [
    [
     1,
-    1550
+    1555
    ]
   ],
-  "total": 1550
+  "total": 1555
  },
  "cookies": {
   "ranges": [
    [
     1,
-    1370
+    1367
    ]
   ],
-  "total": 1795
+  "total": 1784
  },
  "annoyances": {
   "ranges": [
    [
     1,
-    2670
+    2668
    ]
   ],
-  "total": 3211
+  "total": 3201
  },
  "core": {
   "ranges": [
